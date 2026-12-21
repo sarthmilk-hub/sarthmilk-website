@@ -2,7 +2,12 @@
 
 The public website for Sarth Milk Processors Pvt. Ltd., served at https://www.sarthmilk.in/ by GitHub Pages.
 
-- `index.html`: the 3D home page
-- `img/`: product photos, pack artwork and certification badges
-- `js/three.min.js`: the 3D library (three.js r128)
-- Folders such as `pure-ghee/`: links from the old website that forward to the matching section
+- `index.html`: the single-page bilingual (English/Hindi) site — products, Pure Desi Ghee, festival gifting,
+  recipes, Keshar Mohinni trade packs, quality and certifications, about, and a WhatsApp enquiry form.
+- `img/`: product and certification photos used by the page.
+- Old sarthmilk.in page paths (e.g. `pure-ghee/`, `products/`) each have their own folder with a redirect to the
+  matching section of the new single-page site.
+- `CNAME`: the custom domain for GitHub Pages.
+
+Built from `tools/site3.py` in the working project; no prices are shown anywhere on the site, and every product
+photo is shown in full (no cropping).
